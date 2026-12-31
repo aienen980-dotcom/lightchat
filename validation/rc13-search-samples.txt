@@ -1,0 +1,40 @@
+Cloud JVM. Public, keyless requests. No paid models or optional search providers. Only source status and counts recorded.
+
+rc12 baseline
+AGGREGATE 原神7.3 Mwmbl=empty Wikipedia=empty candidates=10 accepted=0 elapsed_ms=1594
+AGGREGATE 原神 7.3 卡池 Gacha=ok(1) BWIKI=ok(1) Mwmbl=empty candidates=2 accepted=2 elapsed_ms=1408
+AGGREGATE 原神 7.3 site:hoyolab.com Mwmbl=empty candidates=0 accepted=0 elapsed_ms=316
+
+rc13 before extending the official feed wait window
+AGGREGATE 原神7.3 GenshinNews=skipped_slow BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=2 accepted=2 elapsed_ms=3402
+AGGREGATE 原神 7.3 卡池 GenshinNews=skipped_slow BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=2 accepted=2 elapsed_ms=2274
+AGGREGATE 原神 7.3|hoyolab.com Mwmbl=empty attempts=0 bodies=0 notes=[no_results] candidates=0 accepted=0 elapsed_ms=191
+AGGREGATE 原神7.3|hoyoverse.com GenshinNews=ok(4) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=4 accepted=4 elapsed_ms=758
+AGGREGATE 原神 7.3 更新说明|ys.mihoyo.com|2026-12-14 GenshinNews=ok(2) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=2 elapsed_ms=1070
+AGGREGATE 原神7.3|ys.mihoyo.com|2026-12-15 GenshinNews=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=1 elapsed_ms=1519
+AGGREGATE 原神7.3 卡池|wiki.biligame.com BWIKI=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=1 accepted=1 elapsed_ms=1071
+AGGREGATE Linux Mwmbl=ok(30) Wikipedia=ok(10) GitHub=ok(13) attempts=0 bodies=0 notes=[ineligible_url, proxy] candidates=133 accepted=30 elapsed_ms=994
+
+rc13 before bounded retries
+AGGREGATE 原神7.3 GenshinNews=ok(3) BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=5 accepted=5 elapsed_ms=4838
+AGGREGATE 原神 7.3 卡池 GenshinNews=ok(1) BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=3 elapsed_ms=1173
+AGGREGATE 原神 7.3|hoyolab.com Mwmbl=empty attempts=0 bodies=0 notes=[no_results] candidates=0 accepted=0 elapsed_ms=231
+AGGREGATE 原神7.3|hoyoverse.com GenshinNews=ok(4) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=4 accepted=4 elapsed_ms=797
+AGGREGATE 原神 7.3 更新说明|ys.mihoyo.com|2026-12-14 GenshinNews=ok(2) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=2 elapsed_ms=1500
+AGGREGATE 原神7.3|ys.mihoyo.com|2026-12-15 unavailable: Failure(com.lightchat.app.model.SearchException: No usable hits and some sources unavailable.)
+AGGREGATE 原神7.3 卡池|wiki.biligame.com BWIKI=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=1 accepted=1 elapsed_ms=449
+AGGREGATE Linux Mwmbl=ok(30) Wikipedia=ok(10) GitHub=ok(13) attempts=0 bodies=0 notes=[ineligible_url, proxy] candidates=133 accepted=30 elapsed_ms=859
+
+rc13 transient HTTP failures before retries
+AGGREGATE 原神7.3|ys.mihoyo.com|2026-12-15 api.mwmbl.org=200 act-api-takumi-static.mihoyo.com=200 GenshinNews=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=1 elapsed_ms=6044
+AGGREGATE 原神 7.3 卡池 api.mwmbl.org=200 cdn.jsdelivr.net=200 wiki.biligame.com=567 act-api-takumi-static.mihoyo.com=200 GenshinNews=ok(1) BWIKI=bad_response Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=2 accepted=2 elapsed_ms=1325
+AGGREGATE 原神7.3 新角色 api.mwmbl.org=200 act-api-takumi-static.mihoyo.com=200 wiki.biligame.com=200 GenshinNews=ok(3) BWIKI=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=4 accepted=4 elapsed_ms=1253
+AGGREGATE 原神7.3 cdn.jsdelivr.net=200 api.mwmbl.org=200 wiki.biligame.com=200 act-api-takumi-static.mihoyo.com=503 GenshinNews=bad_response BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=2 accepted=2 elapsed_ms=5107
+
+rc13 final, read_pages=1, need_content=true, maximum 30 results
+AGGREGATE 原神7.3 cdn.jsdelivr.net=200 api.mwmbl.org=200 wiki.biligame.com=200 GenshinNews=skipped_slow BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=2 accepted=2 elapsed_ms=7198
+AGGREGATE 原神 7.3 卡池 cdn.jsdelivr.net=200 api.mwmbl.org=200 wiki.biligame.com=200 act-api-takumi-static.mihoyo.com=200 GenshinNews=ok(1) BWIKI=ok(1) Gacha=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=3 elapsed_ms=2208
+AGGREGATE 原神7.3|ys.mihoyo.com|2026-12-15 api.mwmbl.org=200 act-api-takumi-static.mihoyo.com=200 GenshinNews=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=3 accepted=1 elapsed_ms=1697
+AGGREGATE 原神7.3|hoyoverse.com api.mwmbl.org=200 sg-public-api-static.hoyoverse.com=200 GenshinNews=ok(4) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=4 accepted=4 elapsed_ms=1101
+AGGREGATE 原神7.3|hoyolab.com api.mwmbl.org=200 Mwmbl=empty attempts=0 bodies=0 notes=[no_results] candidates=0 accepted=0 elapsed_ms=184
+AGGREGATE 原神7.3 新角色 api.mwmbl.org=200 wiki.biligame.com=200 act-api-takumi-static.mihoyo.com=200 GenshinNews=ok(3) BWIKI=ok(1) Mwmbl=empty attempts=0 bodies=1 notes=[source_article] candidates=4 accepted=4 elapsed_ms=965

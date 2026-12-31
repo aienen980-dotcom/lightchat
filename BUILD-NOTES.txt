@@ -1,0 +1,8 @@
+LightChat 0.4.13-rc17 source candidate
+- Version: 0.4.13-rc17, versionCode 47, applicationId com.lightchat.app.
+- Original configuration retained: Gradle 9.6.0, AGP 9.4.1, Kotlin 2.5.0, JDK21, Java/Kotlin target 17.
+- Android compileSdk 37.2, targetSdk 37, minSdk 29; official platform android-37.2, build-tools 36.0.0. Required SDK standard license acceptance was authorized for the development build.
+- No APK, key, signing material or SDK is included in this source tree. See docs/RC17-VALIDATION.zh.md for actual current Gradle exit codes and test counts. Signed APK is a separate compatible-signing deliverable.
+- Host testing includes Robolectric API 34, private JPEG decoding, SQLite and loopback model responses. Physical device behavior and live model services have not been verified.
+- To rebuild with your installed toolchain: bash gradlew --no-daemon --max-workers=1 :app:testDebugUnitTest :app:assembleDebug
+- Added jsoup 1.24.1 from Maven Central for bounded HTML parsing. The Gradle build resolves it automatically.

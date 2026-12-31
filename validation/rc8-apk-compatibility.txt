@@ -1,0 +1,2 @@
+LightChat-0.4.13-rc7.apk broken/fixed/isolated [True, False, False]
+LightChat-0.4.13-rc8.apk broken/fixed/isolated [False, True, True]

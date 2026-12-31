@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_chat_work_active">Restore cannot start while a chat, a pending save or another restore is active. Wait for it to finish, or stop active and queued replies, then try again.</string>
+    <string name="chat_restore_work_active">A restore is in progress or the data has changed. When restore finishes, reopen from the restore screen or remove LightChat from Recents and open it again.</string>
+    <string name="backup_restore_outcome_unknown">The restore outcome is uncertain. Reopen LightChat and check your chats and settings before restoring again.</string>
+</resources>

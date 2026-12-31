@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="memory_sort_recent">Newest first (pinned first)</string>
+    <string name="memory_sort_oldest">Oldest first (pinned first)</string>
+    <string name="memory_loading">Loading memories</string>
+    <string name="memory_retry">Retry</string>
+    <string name="memory_previous">Previous</string>
+    <string name="memory_next">Next</string>
+    <string name="memory_page_label">Page %1$d · %2$d shown</string>
+    <string name="memory_history_empty">No versions found.</string>
+    <string name="memory_status_superseded">superseded</string>
+    <string name="memory_status_pending_review">pending review</string>
+</resources>

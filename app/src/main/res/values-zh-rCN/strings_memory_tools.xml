@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="memory_tools_title">模型记忆工具</string>
+    <string name="memory_tools_explanation">默认关闭。开启后，模型可在已有权限和预算内主动查找当前会话及全局普通（NORMAL）记忆。个人（PERSONAL）和敏感（SENSITIVE）记忆不会进入主动查询。记忆建议只有经你审核后才生效。\n\n可与自动或强制搜索一起使用。联网时只允许从当前问题提取公开查询词。敏感记忆单次授权仍要求关闭搜索。关闭工具会使原待审建议失效，已发出的数据无法撤回。</string>
+    <string name="memory_tools_toggle">允许此对话使用模型记忆工具</string>
+    <string name="memory_tools_configured_off">设置：关闭</string>
+    <string name="memory_tools_configured_on">设置：已为此会话开启</string>
+    <string name="memory_tools_draft_on">已为此新草稿选择开启；首条消息成功保存后才成为该会话的设置。</string>
+    <string name="memory_tools_status_ready">当前条件已满足；开启后才可能在实际请求中提供工具，是否接受由模型服务决定。</string>
+    <string name="memory_tools_status_unknown">模型工具能力未知。可明确选择试用，但服务商可能拒绝工具调用。</string>
+    <string name="memory_tools_status_read_disabled">记忆读取已关闭。请先开启相应的共享读取权限。</string>
+    <string name="memory_tools_status_model_missing">请先选择已配置的模型。</string>
+    <string name="memory_tools_status_unsupported">当前模型明确不支持工具调用。</string>
+    <string name="memory_tools_status_recipient">无法核实当前模型服务，请检查所选模型。</string>
+    <string name="memory_tools_status_busy">开启前请等待当前请求完成或停止；已开启的设置仍可关闭。</string>
+    <string name="memory_tools_status_stale">会话或草稿已变化。若需开启工具，请重新打开此弹窗。</string>
+    <string name="memory_tools_saving">正在保存工具权限…</string>
+    <string name="memory_tools_confirm_title">开启模型记忆工具？</string>
+    <string name="memory_tools_confirm_message">会话：%1$s\nAPI 配置：%2$s\n模型：%3$s\n模型服务：%4$s\n\n允许模型主动查询已授权范围内的普通记忆，并提交需你审核的记忆建议。此设置可与联网搜索同时使用。记忆查询在本地执行，结果只发往所选模型。搜索服务仅收到受限的联网查询词。</string>
+    <string name="memory_tools_confirm_draft">尚未保存的新会话</string>
+    <string name="memory_tools_enable">开启工具</string>
+    <string name="memory_tools_save_failed">无法保存工具设置，访问权限未扩大。</string>
+    <string name="memory_tools_disable_failed">本次应用运行中的工具访问已关闭，但设置保存失败。请重试关闭，以便重启后仍保持关闭。</string>
+    <string name="memory_tools_retry_disable">重试保存关闭状态</string>
+    <string name="memory_tools_short_on">模型记忆工具 · 已开启  ›</string>
+    <string name="memory_tools_short_off">模型记忆工具 · 未开启  ›</string>
+</resources>

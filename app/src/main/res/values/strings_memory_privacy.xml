@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_memory_privacy_dispatch_denied">Memory permission changed. This request was not sent. Send again to continue with your current privacy settings.</string>
+    <string name="memory_privacy_title">Memory &amp; privacy</string>
+    <string name="memory_privacy_explanation">Control shared memory reading for ordinary model requests, including automatic memory and explicitly enabled memory tools. These controls do not filter text you typed or information in chat history. Stored memories are not deleted. Sensitive automatic memory is excluded by default.</string>
+    <string name="memory_privacy_global_read">Allow ordinary chats to use memories</string>
+    <string name="memory_privacy_conversation_read">Allow memory use in this conversation</string>
+    <string name="memory_privacy_allow_next">Allow sensitive memories for next send</string>
+    <string name="memory_privacy_revoke">Revoke sensitive permission</string>
+    <string name="memory_privacy_temporary">Temporary chats never use long-term memories.</string>
+    <string name="memory_privacy_saved_required">Save a normal conversation before granting it a one-time sensitive memory permission.</string>
+    <string name="memory_privacy_scope_changed">The conversation or model selection changed. Review the current settings.</string>
+    <string name="memory_privacy_grant_unavailable">One-time permission requires an idle saved conversation, enabled memory reading, a selected HTTPS model endpoint without a Host override, and independent search turned off.</string>
+    <string name="memory_privacy_armed">One next normal send is authorized only for the selected conversation and model service. Other sends or destinations are not authorized.</string>
+    <string name="memory_privacy_not_armed">Sensitive memories are not authorized for the next send.</string>
+    <string name="memory_privacy_save_failed">Could not save the privacy choice. Access is not widened; retry saving the setting.</string>
+    <string name="memory_privacy_confirm_title">Send sensitive memories once?</string>
+    <string name="memory_privacy_confirm_message">Conversation: %1$s\nAPI profile: %2$s\nModel: %3$s\nModel service: %4$s\n\nOnly the next normal send to this exact model service may include selected sensitive memories within the current memory scopes and budgets. Independent search is not authorized to receive them. Requests already admitted to the network cannot be recalled. This does not authorize other conversations or later sends.</string>
+    <string name="memory_privacy_revoked">Permission revoked for requests not yet admitted to the network. Data already sent cannot be recalled.</string>
+</resources>

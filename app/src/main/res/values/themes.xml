@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.LightChat" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lc_control</item>
+        <item name="colorPrimaryDark">@color/lc_bg</item>
+        <item name="colorAccent">@color/lc_control</item>
+        <item name="colorControlNormal">@color/lc_text_secondary</item>
+        <item name="colorControlActivated">@color/lc_control</item>
+        <item name="android:windowBackground">@color/lc_bg</item>
+        <item name="android:textColorPrimary">@color/lc_text</item>
+        <item name="android:textColorSecondary">@color/lc_text_secondary</item>
+        <item name="android:textColorHint">@color/lc_text_secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/lc_light_system_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/lc_light_system_bars</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentTransitions">false</item>
+        <item name="android:windowActivityTransitions">false</item>
+        <item name="android:windowSharedElementsUseOverlay">false</item>
+        <item name="android:alertDialogTheme">@style/ThemeOverlay.LightChat.Dialog</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.LightChat.Dialog</item>
+    </style>
+
+</resources>

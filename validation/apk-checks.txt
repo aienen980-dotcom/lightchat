@@ -1,0 +1,8 @@
+Original certificate SHA-256 matched, exactly one signer
+Verified using v3 scheme (APK Signature Scheme v3): true
+com.lightchat.app 0.4.13-rc17 (47) min=29 target=37
+zipalign OK
+APK integrity and file list OK
+All non-META-INF entries match compiled APK
+17531349 cbd2b133948d84945d07b624e3b7568a2cfb7a6a0b0051cb8080793f91ecfaa9
+Repack: :app:assembleDebug successful. Every file outside META-INF is identical to the tested full build.

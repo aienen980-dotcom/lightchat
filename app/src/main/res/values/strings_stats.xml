@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Usage statistics</string>
+    <string name="stats_note">Based on saved completed assistant replies, including non-active branches. Provider-reported tokens and client estimates are shown separately. Memory counts come from saved long-term memories.</string>
+    <string name="stats_section_tokens">Token usage</string>
+    <string name="stats_requests_label">Requests</string>
+    <string name="stats_requests_value">%1$s (%2$s provider-reported · %3$s estimated-only)</string>
+    <string name="stats_input_label">Provider input tokens</string>
+    <string name="stats_estimated_input_label">Estimated input tokens</string>
+    <string name="stats_output_label">Output tokens</string>
+    <string name="stats_reasoning_label">Reasoning tokens</string>
+    <string name="stats_total_label">Total tokens</string>
+    <string name="stats_cached_label">Cached input</string>
+    <string name="stats_cached_value">%1$s (%2$s cache hit)</string>
+    <string name="stats_section_latency">Latency</string>
+    <string name="stats_avg_ttft_label">Average first content time (includes legacy)</string>
+    <string name="stats_max_ttft_label">Max first content time (includes legacy)</string>
+    <string name="stats_avg_first_byte_label">Average first SSE data (includes legacy)</string>
+    <string name="stats_avg_render_label">Average content-to-bind (includes legacy)</string>
+    <string name="stats_latency_value">%1$s · %2$d samples</string>
+    <string name="stats_section_models">By model</string>
+    <string name="stats_section_memory">Long-term memory</string>
+    <string name="stats_memory_entries_label">Entries</string>
+    <string name="stats_memory_entries_value">%1$s total · %2$s active · %3$s archived · %4$s superseded · %5$s pending review</string>
+    <string name="stats_memory_scopes_label">Scopes</string>
+    <string name="stats_memory_scopes_value">Global %1$s · Assistant %2$s · Conversation %3$s</string>
+    <string name="stats_memory_safety_label">Sensitivity &amp; sources</string>
+    <string name="stats_memory_safety_value">Sensitive %1$s · Personal %2$s · With sources %3$s</string>
+    <string name="stats_memory_versions_label">History</string>
+    <string name="stats_memory_versions_value">%1$s saved versions · %2$s retrieved at least once</string>
+    <string name="stats_memory_retrieval_label">Last retrieval</string>
+    <string name="stats_memory_retrieval_never">Not retrieved yet</string>
+    <string name="stats_model_value">%1$s requests · input %2$s · output %3$s · total %4$s</string>
+    <string name="stats_none">—</string>
+    <string name="stats_duration_ms">%1$d ms</string>
+    <string name="stats_duration_seconds">%1$.2f s</string>
+    <string name="stats_empty">No saved usage records yet. Statistics appear after an assistant reply with usage data is saved.</string>
+    <string name="stats_load_error">Couldn’t load usage statistics.</string>
+</resources>

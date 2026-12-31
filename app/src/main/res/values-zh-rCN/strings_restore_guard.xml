@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_chat_work_active">聊天、保存或其他恢复操作尚未结束。请等待完成，或停止生成中及排队中的回复，再重试恢复。</string>
+    <string name="chat_restore_work_active">正在恢复备份，或数据已经更新。恢复完成后，请点击恢复页的“重新打开”；若已离开该页，请从最近任务移除 LightChat 后重新打开。</string>
+    <string name="backup_restore_outcome_unknown">无法确认恢复是否完整。请重新打开 LightChat，核对聊天和设置后再决定是否重试。</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_reasoning_preview_leading">为保持滑动流畅，显示思考开头 · 已接收 %1$d 字符。下方可查看完整思考。</string>
+    <string name="chat_reasoning_preview_latest">为保持滑动流畅，显示最新一段 · 已接收 %1$d 字符。</string>
+    <string name="chat_reasoning_preview_held">选择文本时暂停更新预览 · 已接收 %1$d 字符。</string>
+    <string name="chat_reasoning_full">查看完整已收思考</string>
+    <string name="chat_reasoning_tool_fragment">[未完成的工具片段]</string>
+    <string name="chat_answer_preview_limited">为保持滑动流畅，显示回复开头 · 已接收 %1$d 字符。下方可查看完整 Markdown 原文和来源。</string>
+    <string name="chat_answer_full">查看完整已收回复</string>
+    <string name="chat_status_with_partial">%1$s · 可查看已接收内容</string>
+    <string name="chat_received_reasoning_title">已接收的思考</string>
+    <string name="chat_received_answer_title">已接收的回复</string>
+    <string name="chat_received_reasoning_snapshot">打开时已接收的可显示思考文本，不包含模型隐藏的内容。</string>
+    <string name="chat_received_answer_snapshot">打开时已接收的回复原文，包含 Markdown 和已有来源附录。</string>
+    <string name="chat_received_loading">正在整理已接收文本…</string>
+    <string name="chat_received_load_failed">无法整理已接收文本，请关闭后重试。</string>
+    <string name="chat_received_page">第 %1$d / %2$d 页</string>
+    <string name="chat_received_previous">上一页</string>
+    <string name="chat_received_next">下一页</string>
+    <string name="chat_received_copy_page">复制本页</string>
+    <string name="chat_received_copy_all">全部复制</string>
+    <string name="chat_received_copy_long">文本过长，无法安全地一次复制，请逐页复制。</string>
+    <string name="chat_received_copy_failed">无法复制文本，请重试。</string>
+</resources>
+

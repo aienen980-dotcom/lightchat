@@ -1,0 +1,17 @@
+Early sample
+Python 3.13 release notes http=200 rssItems=10 accepted=0
+Python "3.13" release notes http=200 rssItems=10 accepted=0
+原神 7.3 卡池 http=200 rssItems=0 accepted=0
+原神 "7.3" 卡池 http=200 rssItems=0 accepted=0
+比特币 今日价格 http=200 rssItems=0 accepted=0
+"比特币" 今日价格 http=200 rssItems=0 accepted=0
+Bitcoin price http=200 rssItems=10 accepted=2
+Final sample
+Python 3.13 release notes http=200 rssItems=10 accepted=0
+Python "3.13" release notes http=200 rssItems=10 accepted=0
+原神 7.3 卡池 http=200 rssItems=0 accepted=0
+原神 "7.3" 卡池 http=200 rssItems=0 accepted=0
+比特币 今日价格 http=200 rssItems=0 accepted=0
+"比特币" 今日价格 http=200 rssItems=0 accepted=0
+Bitcoin price http=200 rssItems=0 accepted=0
+"Bitcoin" price http=200 rssItems=0 accepted=0

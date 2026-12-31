@@ -1,0 +1,5 @@
+FREE GPTAstra api.mwmbl.org=200 api.mwmbl.org=200 accepted=5
+FREE Android 16 新特性 api.mwmbl.org=200 accepted=5
+FREE 原神 7.3 卡池 cdn.jsdelivr.net=200 accepted=1
+FREE Python 3.13 发布说明 docs.python.org=200 accepted=1
+MWMBL GPTAstra api.mwmbl.org=200 api.mwmbl.org=200 accepted=5

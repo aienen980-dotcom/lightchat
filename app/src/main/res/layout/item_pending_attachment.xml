@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/lc_space_sm"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/chat_bg_starter"
+    android:paddingStart="4dp"
+    android:paddingEnd="0dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <ImageView
+        android:id="@+id/chat_pending_thumb"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null"
+        android:background="@color/lc_surface_raised" />
+
+    <TextView
+        android:id="@+id/chat_pending_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:maxWidth="96dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textColor="@color/lc_text"
+        android:textSize="12sp" />
+
+    <ImageButton
+        android:id="@+id/chat_pending_remove"
+        style="@style/Widget.LightChat.IconButton"
+        android:layout_width="@dimen/lc_touch_target"
+        android:layout_height="@dimen/lc_touch_target"
+        android:padding="12dp"
+        android:src="@drawable/ic_chat_close"
+        android:contentDescription="@string/chat_remove_attachment"
+        app:tint="@color/lc_text_secondary" />
+</LinearLayout>

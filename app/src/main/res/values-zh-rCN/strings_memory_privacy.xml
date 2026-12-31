@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_memory_privacy_dispatch_denied">记忆权限已变更，本次请求未发送。请按当前隐私设置重新发送。</string>
+    <string name="memory_privacy_title">记忆与隐私</string>
+    <string name="memory_privacy_explanation">控制普通会话模型请求的共享记忆读取，包括自动记忆和明确开启的模型记忆工具。这些开关不会筛除你输入的文字或聊天历史，也不会删除已保存的记忆。敏感记忆默认不自动注入。</string>
+    <string name="memory_privacy_global_read">允许普通聊天读取记忆</string>
+    <string name="memory_privacy_conversation_read">允许当前会话读取记忆</string>
+    <string name="memory_privacy_allow_next">仅授权下一次发送敏感记忆</string>
+    <string name="memory_privacy_revoke">撤销敏感记忆授权</string>
+    <string name="memory_privacy_temporary">临时聊天永远不读取长期记忆。</string>
+    <string name="memory_privacy_saved_required">请先保存普通会话，再为该会话单次授权敏感记忆。</string>
+    <string name="memory_privacy_scope_changed">会话或模型选择已变更，请重新确认当前设置。</string>
+    <string name="memory_privacy_grant_unavailable">单次授权要求已保存且空闲的普通会话、开启记忆读取、选择未覆盖 Host 的 HTTPS 模型服务，并关闭独立搜索。</string>
+    <string name="memory_privacy_armed">仅已授权下一次向这个会话所选模型服务的普通发送；其它发送或目标未授权。</string>
+    <string name="memory_privacy_not_armed">下一次发送未获得敏感记忆授权。</string>
+    <string name="memory_privacy_save_failed">隐私设置保存失败，不会扩大读取权限。请重试保存。</string>
+    <string name="memory_privacy_confirm_title">仅本次发送敏感记忆？</string>
+    <string name="memory_privacy_confirm_message">会话：%1$s\nAPI 配置：%2$s\n模型：%3$s\n模型服务：%4$s\n\n仅下一次向该模型服务的普通发送，可以在当前记忆范围和预算内注入选中的敏感记忆。不会提供给独立搜索。已经进入网络发送的请求无法撤回。其它会话或后续发送均未授权。</string>
+    <string name="memory_privacy_revoked">已撤销尚未进入网络发送的请求授权。已发送的数据无法撤回。</string>
+</resources>

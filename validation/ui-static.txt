@@ -1,0 +1,7 @@
+Static sheet/details assertions: 16/16 pass; 0 fail.
+Static XML/source assertions: 57/57 pass; 0 fail.
+16/16 actual native source linkage checks pass; 0 fail
+8/8 static linkage checks pass; 0 fail
+20/20 actual native memory tool/review linkage checks pass; 0 fail
+18/18 actual native received text linkage checks pass; 0 fail
+791 791 localization keys and numbered format arguments matched

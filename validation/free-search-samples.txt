@@ -1,0 +1,11 @@
+FREE 原神 7.3 卡池 cdn.jsdelivr.net=200 accepted=1
+FREE Python 3.13 发布说明 docs.python.org=200 accepted=1
+FREE 比特币 今日价格 api.exchange.coinbase.com=200 accepted=1
+FREE Android 16 新特性 api.mwmbl.org=200 accepted=5
+FREE 地球 自转周期 api.mwmbl.org=200 zh.wikipedia.org=200 accepted=5
+FREE Linux kernel api.mwmbl.org=200 accepted=5
+FREE site:python.org Python 3.13 api.mwmbl.org=200 accepted=2
+FREE 2026 世界杯 冠军 api.mwmbl.org=200 zh.wikipedia.org=200 accepted=5
+MWMBL Python 3.13 release notes api.mwmbl.org=200 accepted=5
+MWMBL 原神 7.3 卡池 api.mwmbl.org=200 accepted=0
+MWMBL 比特币 今日价格 api.mwmbl.org=200 accepted=0

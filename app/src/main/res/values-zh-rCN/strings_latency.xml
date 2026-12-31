@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_latency_prepare">本地准备 %1$s</string>
+    <string name="chat_latency_queue">排队／前台等待 %1$s</string>
+    <string name="chat_latency_request_prepare">记忆／工具准备 %1$s</string>
+    <string name="chat_latency_fit">最终预算拟合（累计）%1$s</string>
+    <string name="chat_latency_turn_reasoning">提交→首推理 %1$s</string>
+    <string name="chat_latency_turn_answer">提交→首正文 %1$s</string>
+    <string name="chat_latency_reasoning_bind">推理事件→可见绑定 %1$s</string>
+    <string name="chat_latency_reasoning_draw">推理事件→绘制 %1$s</string>
+    <string name="chat_latency_answer_bind">正文事件→可见绑定 %1$s</string>
+    <string name="chat_latency_answer_draw">正文事件→绘制 %1$s</string>
+    <string name="chat_latency_attempt_info">网络事件从各次请求各自启动起算；绘制指应用实际绘制，不等于屏幕像素显示。未观测项省略。</string>
+    <string name="chat_latency_initial">首轮请求</string>
+    <string name="chat_latency_continuation">模型后续轮</string>
+    <string name="chat_latency_search">搜索后续轮</string>
+    <string name="chat_latency_tool_fallback">工具兼容降级</string>
+    <string name="chat_latency_usage_retry">用量字段兼容重试</string>
+    <string name="chat_latency_attempt">第 %1$d 次请求 · %2$s</string>
+    <string name="chat_latency_call">提交后请求启动 %1$s</string>
+    <string name="chat_latency_serialize">构建／序列化请求 %1$s</string>
+    <string name="chat_latency_wait_admission">序列化后→入队 %1$s</string>
+    <string name="chat_latency_headers_end">响应头收齐 %1$s</string>
+    <string name="chat_latency_first_data">首个 SSE 数据事件 %1$s</string>
+    <string name="chat_latency_after_headers">响应头→首 SSE 数据 %1$s</string>
+    <string name="chat_latency_first_reasoning">首推理文本 %1$s</string>
+    <string name="chat_latency_first_answer">首正文文本 %1$s</string>
+    <string name="chat_latency_omitted">另有 %1$d 次请求未保留诊断</string>
+    <string name="chat_latency_legacy">历史计时（旧口径，不可直接对比）</string>
+    <string name="chat_latency_reported">服务器声明耗时 %1$s</string>
+    <string name="chat_latency_legacy_sse">首 SSE（旧）%1$s</string>
+    <string name="chat_latency_legacy_token">首内容（旧）%1$s</string>
+    <string name="chat_latency_legacy_bind">绑定（旧）%1$s</string>
+    <string name="chat_latency_legacy_headers">响应头（旧）%1$s</string>
+    <string name="chat_latency_last_reported">末次请求服务器声明耗时 %1$s</string>
+    <string name="chat_latency_last_response">末次请求响应 ID %1$s</string>
+</resources>

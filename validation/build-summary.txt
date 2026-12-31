@@ -1,0 +1,8 @@
+Gradle Wrapper 9.6.0 / JDK 21 / compileSdk 37.2 / Build Tools 36.0.0
+:app:testDebugUnitTest :app:assembleDebug
+WARNING: platform-tools package is not installed.
+> Task :app:testDebugUnitTest
+> Task :app:assembleDebug
+BUILD SUCCESSFUL in 3m 48s
+198 suites
+{'tests': 2057, 'failures': 0, 'errors': 0, 'skipped': 0}

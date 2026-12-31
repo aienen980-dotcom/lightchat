@@ -1,0 +1,14 @@
+Cloud JVM single search samples. 30 result limit. No Bing, SearXNG or page reading enabled.
+First pass, before removing the extra GitHub request on Python release notes.
+AGGREGATE Linux Mwmbl=ok(30) Wikipedia=ok(10) GitHub=ok(13) candidates=136 accepted=30 elapsed_ms=2571
+AGGREGATE OpenAI Mwmbl=ok(30) Wikipedia=ok(10) candidates=98 accepted=30 elapsed_ms=452
+AGGREGATE 原神 7.3 卡池 Gacha=ok(1) BWIKI=ok(1) Mwmbl=empty candidates=2 accepted=2 elapsed_ms=1764
+AGGREGATE GPTAstra Mwmbl=ok(9) Wikipedia=empty candidates=10 accepted=9 elapsed_ms=1256
+AGGREGATE Python 3.14 release notes Python=ok(1) Mwmbl=ok(6) GitHub=empty candidates=8 accepted=7 elapsed_ms=589
+Second pass, release notes routing updated.
+AGGREGATE Linux Mwmbl=ok(30) Wikipedia=ok(10) GitHub=ok(13) candidates=136 accepted=30 elapsed_ms=4506
+AGGREGATE OpenAI Mwmbl=ok(30) Wikipedia=ok(10) candidates=98 accepted=30 elapsed_ms=398
+AGGREGATE 原神 7.3 卡池 Gacha=ok(1) BWIKI=ok(1) Mwmbl=empty candidates=2 accepted=2 elapsed_ms=1680
+AGGREGATE GPTAstra Mwmbl=ok(9) Wikipedia=empty candidates=10 accepted=9 elapsed_ms=1333
+AGGREGATE Python 3.14 release notes Python=ok(1) Mwmbl=ok(6) candidates=8 accepted=7 elapsed_ms=610
+PASS Python documentation HTML fixture via host, bytes=37315 extracted chars=699; device/page network transport not tested.

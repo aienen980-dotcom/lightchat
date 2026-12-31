@@ -1,0 +1,8 @@
+rc7 baseline
+Native regex compiler: libicui18n.so.76
+FreeSearch.kt:182 U_REGEX_RULE_SYNTAX offset 51
+61 constant Kotlin search regexes checked, 1 rejected
+
+rc8
+Native regex compiler: libicui18n.so.76
+62 constant Kotlin search regexes checked, 0 rejected

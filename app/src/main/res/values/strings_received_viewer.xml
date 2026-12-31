@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_reasoning_preview_leading">Showing the beginning for smoother scrolling · %1$d characters received. Read the full received reasoning below.</string>
+    <string name="chat_reasoning_preview_latest">Showing the latest part for smoother scrolling · %1$d characters received.</string>
+    <string name="chat_reasoning_preview_held">Preview paused while text is selected · %1$d characters received.</string>
+    <string name="chat_reasoning_full">Read full received reasoning</string>
+    <string name="chat_reasoning_tool_fragment">[Incomplete tool fragment]</string>
+    <string name="chat_answer_preview_limited">Showing the beginning for smoother scrolling · %1$d characters received. Full Markdown and sources are available below.</string>
+    <string name="chat_answer_full">Read full received answer</string>
+    <string name="chat_status_with_partial">%1$s · Received content available</string>
+    <string name="chat_received_reasoning_title">Received reasoning</string>
+    <string name="chat_received_answer_title">Received answer</string>
+    <string name="chat_received_reasoning_snapshot">Display-safe reasoning received up to the moment this viewer was opened, without model-hidden content.</string>
+    <string name="chat_received_answer_snapshot">Original answer received up to the moment this viewer was opened, including any Markdown and source appendix.</string>
+    <string name="chat_received_loading">Preparing received text…</string>
+    <string name="chat_received_load_failed">Could not prepare the received text. Close this viewer and try again.</string>
+    <string name="chat_received_page">Page %1$d of %2$d</string>
+    <string name="chat_received_previous">Previous</string>
+    <string name="chat_received_next">Next</string>
+    <string name="chat_received_copy_page">Copy page</string>
+    <string name="chat_received_copy_all">Copy all</string>
+    <string name="chat_received_copy_long">This text is too large for a safe single clipboard operation. Copy it page by page.</string>
+    <string name="chat_received_copy_failed">Could not copy the text. Try again.</string>
+</resources>
+

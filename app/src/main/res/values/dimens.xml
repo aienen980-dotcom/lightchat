@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="lc_space_xs">4dp</dimen>
+    <dimen name="lc_space_sm">8dp</dimen>
+    <dimen name="lc_space_md">16dp</dimen>
+    <dimen name="lc_space_lg">24dp</dimen>
+    <dimen name="lc_touch_target">48dp</dimen>
+    <dimen name="lc_radius_sm">12dp</dimen>
+    <dimen name="lc_radius_md">16dp</dimen>
+    <dimen name="lc_radius_lg">24dp</dimen>
+    <dimen name="lc_toolbar_action_gap">2dp</dimen>
+</resources>

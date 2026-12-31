@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">使用统计</string>
+    <string name="stats_note">统计基于已保存的助手回复（包括非当前分支）。服务商上报的 token 与客户端估算分开显示。记忆统计来自已保存的长期记忆。</string>
+    <string name="stats_section_tokens">Token 用量</string>
+    <string name="stats_requests_label">请求数</string>
+    <string name="stats_requests_value">%1$s（%2$s 次服务商上报 · %3$s 次仅估算）</string>
+    <string name="stats_input_label">服务商上报输入 token</string>
+    <string name="stats_estimated_input_label">客户端估算输入 token</string>
+    <string name="stats_output_label">输出 token</string>
+    <string name="stats_reasoning_label">推理 token</string>
+    <string name="stats_total_label">合计 token</string>
+    <string name="stats_cached_label">缓存输入</string>
+    <string name="stats_cached_value">%1$s（缓存命中 %2$s）</string>
+    <string name="stats_section_latency">延迟</string>
+    <string name="stats_avg_ttft_label">平均首内容耗时（含旧口径）</string>
+    <string name="stats_max_ttft_label">最大首内容耗时（含旧口径）</string>
+    <string name="stats_avg_first_byte_label">平均首 SSE 数据（含旧口径）</string>
+    <string name="stats_avg_render_label">平均内容到绑定（含旧口径）</string>
+    <string name="stats_latency_value">%1$s · %2$d 次样本</string>
+    <string name="stats_section_models">按模型</string>
+    <string name="stats_section_memory">长期记忆</string>
+    <string name="stats_memory_entries_label">条目</string>
+    <string name="stats_memory_entries_value">共 %1$s 条 · 活跃 %2$s · 归档 %3$s · 已替代 %4$s · 待审 %5$s</string>
+    <string name="stats_memory_scopes_label">作用域</string>
+    <string name="stats_memory_scopes_value">全局 %1$s · 助手 %2$s · 会话 %3$s</string>
+    <string name="stats_memory_safety_label">敏感度与来源</string>
+    <string name="stats_memory_safety_value">敏感 %1$s · 个人 %2$s · 有来源 %3$s</string>
+    <string name="stats_memory_versions_label">历史</string>
+    <string name="stats_memory_versions_value">累计保存 %1$s 个版本 · 已检索过 %2$s 条</string>
+    <string name="stats_memory_retrieval_label">最近检索</string>
+    <string name="stats_memory_retrieval_never">尚未检索</string>
+    <string name="stats_model_value">%1$s 次请求 · 输入 %2$s · 输出 %3$s · 合计 %4$s</string>
+    <string name="stats_none">—</string>
+    <string name="stats_duration_ms">%1$d ms</string>
+    <string name="stats_duration_seconds">%1$.2f s</string>
+    <string name="stats_empty">还没有保存的用量记录。收到并保存带用量数据的助手回复后，这里会显示统计。</string>
+    <string name="stats_load_error">加载使用统计失败。</string>
+</resources>

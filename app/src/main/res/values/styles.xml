@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dotted style names implicitly inherit from this base. -->
+    <style name="Widget.LightChat" parent="" />
+
+    <style name="Widget.LightChat.IconButton">
+        <item name="android:layout_width">@dimen/lc_touch_target</item>
+        <item name="android:layout_height">@dimen/lc_touch_target</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">centerInside</item>
+        <item name="tint">@color/lc_text</item>
+    </style>
+
+    <style name="Widget.LightChat.PrimaryButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/lc_touch_target</item>
+        <item name="android:minWidth">@dimen/lc_touch_target</item>
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingRight">20dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/lc_on_control</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.LightChat.SecondaryButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/lc_touch_target</item>
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textColor">@color/lc_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.LightChat.TextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/lc_touch_target</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:textColor">@color/lc_control</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.LightChat.TextInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/lc_touch_target</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/lc_text</item>
+        <item name="android:textColorHint">@color/lc_text_secondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:imeOptions">actionNext</item>
+    </style>
+
+    <style name="TextAppearance.LightChat.Title" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/lc_text</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.LightChat.Section" parent="TextAppearance.AppCompat.Subhead">
+        <item name="android:textColor">@color/lc_text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="TextAppearance.LightChat.Body" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textColor">@color/lc_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="TextAppearance.LightChat.Secondary" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:textColor">@color/lc_text_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="ThemeOverlay.LightChat.Dialog" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="colorAccent">@color/lc_control</item>
+        <item name="colorPrimary">@color/lc_control</item>
+        <item name="android:textColorPrimary">@color/lc_text</item>
+        <item name="android:textColorSecondary">@color/lc_text_secondary</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.LightChat.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.LightChat.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.LightChat.DialogButton</item>
+    </style>
+
+    <style name="Widget.LightChat.DialogButton" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:minHeight">@dimen/lc_touch_target</item>
+        <item name="android:textColor">@color/lc_control</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

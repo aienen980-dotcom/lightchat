@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="@color/lc_chat_card"
+        android:pathData="M32,2 A30,30 0,1 1,32 62 A30,30 0,1 1,32 2" />
+    <path android:strokeColor="@color/lc_control" android:strokeWidth="2.8"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M18,19 H43 Q47,19 47,23 V37 Q47,41 43,41 H30 L22,47 V41 H18 Q14,41 14,37 V23 Q14,19 18,19 Z" />
+    <path android:strokeColor="@color/lc_control" android:strokeWidth="2.8"
+        android:strokeLineCap="round" android:pathData="M23,28 H38 M23,34 H33" />
+</vector>

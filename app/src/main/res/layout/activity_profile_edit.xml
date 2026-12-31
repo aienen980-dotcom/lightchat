@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/profileEditRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lc_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/profileEditTopBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp">
+
+        <ImageButton
+            android:id="@+id/profileEditBack"
+            style="@style/Widget.LightChat.IconButton"
+            android:contentDescription="@string/common_back"
+            android:src="@drawable/ic_settings_back" />
+
+        <TextView
+            android:id="@+id/profileEditTitle"
+            style="@style/TextAppearance.LightChat.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="@string/settings_add_profile_title" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/profileEditScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:labelFor="@+id/profileEditName"
+                android:paddingStart="4dp"
+                android:paddingBottom="6dp"
+                android:text="@string/settings_field_name" />
+
+            <EditText
+                android:id="@+id/profileEditName"
+                style="@style/Widget.LightChat.TextInput"
+                android:hint="@string/settings_name_hint"
+                android:imeOptions="actionNext"
+                android:inputType="text" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:labelFor="@+id/profileEditProtocol"
+                android:paddingStart="4dp"
+                android:paddingBottom="6dp"
+                android:text="@string/settings_field_protocol" />
+
+            <TextView
+                android:id="@+id/profileEditProtocol"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input_selectable"
+                android:clickable="true"
+                android:drawablePadding="8dp"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="48dp"
+                android:paddingStart="14dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="12dp"
+                android:textColor="@color/lc_text"
+                android:textSize="15sp" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:labelFor="@+id/profileEditBaseUrl"
+                android:paddingStart="4dp"
+                android:paddingBottom="6dp"
+                android:text="@string/settings_field_base_url" />
+
+            <EditText
+                android:id="@+id/profileEditBaseUrl"
+                style="@style/Widget.LightChat.TextInput"
+                android:hint="@string/settings_base_url_hint"
+                android:imeOptions="actionNext"
+                android:inputType="textUri" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/settings_base_url_helper" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:labelFor="@+id/profileEditApiKey"
+                android:paddingStart="4dp"
+                android:paddingBottom="6dp"
+                android:text="@string/settings_field_api_key" />
+
+            <EditText
+                android:id="@+id/profileEditApiKey"
+                style="@style/Widget.LightChat.TextInput"
+                android:hint="@string/settings_api_key_hint_new"
+                android:imeOptions="actionNext"
+                android:importantForAutofill="no"
+                android:saveEnabled="false"
+                android:inputType="textPassword|textNoSuggestions" />
+
+            <TextView
+                android:id="@+id/profileEditApiKeyHelper"
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/settings_api_key_helper_blank" />
+
+            <CheckBox
+                android:id="@+id/profileEditClearKey"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:buttonTint="@color/lc_control"
+                android:minHeight="48dp"
+                android:text="@string/settings_clear_saved_key"
+                android:textColor="@color/lc_text"
+                android:textSize="15sp"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:labelFor="@+id/profileEditDefaultModel"
+                android:paddingStart="4dp"
+                android:paddingBottom="6dp"
+                android:text="@string/settings_field_default_model" />
+
+            <EditText
+                android:id="@+id/profileEditDefaultModel"
+                style="@style/Widget.LightChat.TextInput"
+                android:hint="@string/settings_default_model_hint"
+                android:imeOptions="actionDone"
+                android:inputType="text" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/settings_default_model_helper" />
+
+            <CheckBox
+                android:id="@+id/profileEditAllowHttp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:buttonTint="@color/lc_control"
+                android:minHeight="48dp"
+                android:text="@string/settings_allow_insecure_http"
+                android:textColor="@color/lc_text"
+                android:textSize="15sp" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/settings_allow_insecure_http_warning"
+                android:textColor="@color/lc_danger" />
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/lc_border" />
+
+    <LinearLayout
+        android:id="@+id/profileEditBottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/profileEditFormError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:accessibilityLiveRegion="polite"
+            android:lineSpacingMultiplier="1.15"
+            android:textColor="@color/lc_danger"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/profileEditStatusContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_settings_status"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <ProgressBar
+                android:id="@+id/profileEditStatusProgress"
+                style="?android:attr/progressBarStyleSmall"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="10dp"
+                android:indeterminate="true"
+                android:indeterminateTint="@color/lc_control" />
+
+            <TextView
+                android:id="@+id/profileEditStatusText"
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:accessibilityLiveRegion="polite" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/profileEditTest"
+                style="@style/Widget.LightChat.SecondaryButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="@string/settings_button_test"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/profileEditFetch"
+                style="@style/Widget.LightChat.SecondaryButton"
+                android:layout_width="0dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="@string/settings_button_fetch"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/profileEditFetchHint"
+            style="@style/TextAppearance.LightChat.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:text="@string/settings_error_save_first"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/profileEditSave"
+            style="@style/Widget.LightChat.PrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_marginTop="8dp"
+            android:text="@string/common_save"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,2 @@
+Native regex compiler: libicui18n.so.76
+73 constant Kotlin search regexes checked, 0 rejected

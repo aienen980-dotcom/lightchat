@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lc_bg">#222220</color>
+    <color name="lc_surface">#2C2B28</color>
+    <color name="lc_surface_raised">#33312D</color>
+    <color name="lc_bubble_user">#2C2B28</color>
+    <color name="lc_code_bg">#191918</color>
+    <color name="lc_text">#EEECE6</color>
+    <color name="lc_text_secondary">#AAA69D</color>
+    <color name="lc_accent">#D39A7E</color>
+    <color name="lc_control">#D39A7E</color>
+    <color name="lc_on_control">#222220</color>
+    <color name="lc_border">#3B3934</color>
+    <color name="lc_danger">#E08A7E</color>
+    <color name="lc_success">#9CC49F</color>
+    <color name="lc_scrim">#99000000</color>
+    <color name="lc_ripple">#33FFFFFF</color>
+    <color name="lc_selected">#33D39A7E</color>
+    <color name="lc_launcher_bg">#A9684D</color>
+    <color name="lc_launcher_fg">#FAF9F5</color>
+    <color name="lc_chat_canvas">#20211F</color>
+    <color name="lc_chat_card">#2B2C29</color>
+    <color name="lc_chat_subtle">#30312E</color>
+    <color name="lc_chat_outline">#40413D</color>
+    <color name="lc_thinking_capsule">#2F3136</color>
+    <color name="lc_thinking_track">#24262A</color>
+    <color name="lc_thinking_low">#8FB4E0</color>
+    <color name="lc_thinking_medium">#5B9BFF</color>
+    <color name="lc_thinking_high">#B9A4F5</color>
+    <color name="lc_thinking_power">#FF9A5C</color>
+</resources>

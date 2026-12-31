@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_attachment_draft_changed">Attachments changed while preparing the message. Review them and tap Send again.</string>
+    <string name="chat_tools_auto_fallback">The model rejected web-search tools. Auto mode may retry once without web search.</string>
+</resources>

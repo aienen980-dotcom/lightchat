@@ -1,0 +1,38 @@
+turns OK
+----------------------------------------------------------------------
+Ran 19 tests in 0.203s
+
+OK
+recovery OK
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
+consent OK
+PASS revoke-first: actual rollback, terminal stale, re-enable cannot revive
+PASS approval-first: exact approved atomics; later OFF cannot authorize old pending
+restore OK
+PASS OVERWRITE (actual admission/fence and synthetic SQLite v8)
+PASS MERGE (actual admission/fence and synthetic SQLite v8)
+PASS ROLLBACK (actual admission/fence and synthetic SQLite v8)
+PASS UNCERTAIN (actual admission/fence and synthetic SQLite v8)
+memory_page OK
+PASS source query: 53 source rows only for 50 current-page memory IDs
+Host SQLite EXPLAIN QUERY PLAN (first page; not a device benchmark):
+(7, 0, 223, 'SCAN memories USING INDEX idx_memory_browser')
+PASS host SQLite checks; synthetic 10k fixture; Android query cancellation/UI not covered
+memory_retrieval OK
+(96, 69, 60, 'SEARCH memories USING INDEX idx_memories_scope_status (scope_type=? AND scope_id=? AND status=?)')
+(120, 0, 0, 'CORRELATED SCALAR SUBQUERY 1')
+(124, 120, 39, 'SEARCH t USING COVERING INDEX sqlite_autoindex_memory_tombstones_1 (memory_id=?)')
+PASS host SQLite retrieval query / ranking parity; no Android-native or latency claims
+memory_tool OK
+----------------------------------------------------------------------
+Ran 5 tests in 0.813s
+
+OK
+PASS rc4 v7 to v8, fresh schema parity, retained rows, integrity and cascade rollback
+----------------------------------------------------------------------
+Ran 9 tests in 0.039s
+
+OK

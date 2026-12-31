@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/backupRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lc_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/backupTopBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="56dp"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp">
+
+        <ImageButton
+            android:id="@+id/backupBack"
+            style="@style/Widget.LightChat.IconButton"
+            android:contentDescription="@string/common_back"
+            android:src="@drawable/ic_settings_back" />
+
+        <TextView
+            style="@style/TextAppearance.LightChat.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="@string/backup_title" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="28dp">
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingBottom="8dp"
+                android:text="@string/backup_section_export" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/backup_export_desc" />
+
+            <Button
+                android:id="@+id/backupExportButton"
+                style="@style/Widget.LightChat.PrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_marginTop="14dp"
+                android:text="@string/backup_export_button" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:paddingStart="4dp"
+                android:paddingBottom="8dp"
+                android:text="@string/backup_section_restore" />
+
+            <TextView
+                style="@style/TextAppearance.LightChat.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/backup_restore_desc" />
+
+            <Button
+                android:id="@+id/backupChooseButton"
+                style="@style/Widget.LightChat.SecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_marginTop="14dp"
+                android:text="@string/backup_choose_file" />
+
+            <TextView
+                android:id="@+id/backupFileValue"
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/backup_no_file" />
+
+            <TextView
+                android:id="@+id/backupModeLabel"
+                style="@style/TextAppearance.LightChat.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/backup_mode_label" />
+
+            <RadioGroup
+                android:id="@+id/backupModeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/backupModeMerge"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:minHeight="48dp"
+                    android:text="@string/backup_mode_merge"
+                    android:textColor="@color/lc_text"
+                    android:textSize="15sp" />
+
+                <RadioButton
+                    android:id="@+id/backupModeOverwrite"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/backup_mode_overwrite"
+                    android:textColor="@color/lc_danger"
+                    android:textSize="15sp" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/backupModeDescription"
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/backup_mode_merge_desc" />
+
+            <Button
+                android:id="@+id/backupPreviewButton"
+                style="@style/Widget.LightChat.SecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_marginTop="14dp"
+                android:enabled="false"
+                android:text="@string/backup_preview_button" />
+
+            <LinearLayout
+                android:id="@+id/backupPreviewCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_settings_section"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/TextAppearance.LightChat.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/backup_preview_title"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/backupPreviewSummary"
+                    style="@style/TextAppearance.LightChat.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/backupPreviewSettings"
+                    style="@style/TextAppearance.LightChat.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/backupPreviewCredentials"
+                    style="@style/TextAppearance.LightChat.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" />
+
+                <TextView
+                    android:id="@+id/backupPreviewConflicts"
+                    style="@style/TextAppearance.LightChat.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/backup_preview_conflicts"
+                    android:textColor="@color/lc_danger"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/backupOverwriteWarning"
+                    style="@style/TextAppearance.LightChat.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/backup_preview_overwrite_warning"
+                    android:textColor="@color/lc_danger"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/backupRestoreButton"
+                style="@style/Widget.LightChat.PrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_marginTop="16dp"
+                android:enabled="false"
+                android:text="@string/backup_restore_button"
+                android:visibility="gone" />
+
+            <ProgressBar
+                android:id="@+id/backupProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:indeterminate="true"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/backupStatus"
+                style="@style/TextAppearance.LightChat.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

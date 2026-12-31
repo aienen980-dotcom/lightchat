@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Chat" parent="" />
+
+    <!-- Tappable starter prompt shown in the empty chat state. -->
+    <style name="Chat.Starter">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/lc_touch_target</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:background">@drawable/chat_bg_starter</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/lc_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="ThemeOverlay.LightChat.ModelSheet" parent="ThemeOverlay.LightChat.Dialog">
+        <item name="android:windowBackground">@drawable/chat_bg_model_sheet</item>
+        <item name="android:windowMinWidthMajor">100%</item>
+        <item name="android:windowMinWidthMinor">100%</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:windowAnimationStyle">@style/Animation.LightChat.BottomSheet</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="ThemeOverlay.LightChat.ThinkingSheet" parent="ThemeOverlay.LightChat.ModelSheet">
+    </style>
+    <style name="Animation.LightChat.BottomSheet" parent="">
+        <item name="android:windowEnterAnimation">@anim/sheet_enter</item>
+        <item name="android:windowExitAnimation">@anim/sheet_exit</item>
+    </style>
+</resources>

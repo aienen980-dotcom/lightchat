@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="memory_tools_title">Model memory tools</string>
+    <string name="memory_tools_explanation">Off by default. Allow the model to look up NORMAL memories from this conversation and global memory within your permissions and budgets. Active lookup excludes PERSONAL and SENSITIVE items. Proposals require your approval.\n\nWorks with Auto and Always on search. Web queries are limited to public terms from the current question. One-time sensitive access still requires search to be off. Disabling tools invalidates pending proposals and cannot recall sent data.</string>
+    <string name="memory_tools_toggle">Allow model memory tools for this chat</string>
+    <string name="memory_tools_configured_off">Configured: off</string>
+    <string name="memory_tools_configured_on">Configured: on for this conversation</string>
+    <string name="memory_tools_draft_on">Chosen for this new draft. It becomes a saved conversation setting only after the first message is successfully saved.</string>
+    <string name="memory_tools_status_ready">Current prerequisites are met. Enabling allows tools to be offered; the actual request determines whether the provider accepts them.</string>
+    <string name="memory_tools_status_unknown">This model has not declared tool support. You may explicitly try, but the provider could reject the tools.</string>
+    <string name="memory_tools_status_read_disabled">Memory reading is disabled. Enable the required shared read permissions first.</string>
+    <string name="memory_tools_status_model_missing">Choose a configured model first.</string>
+    <string name="memory_tools_status_unsupported">The selected model declares no tool support.</string>
+    <string name="memory_tools_status_recipient">The selected model service could not be verified for this choice.</string>
+    <string name="memory_tools_status_busy">Finish or stop the visible turn before enabling. An existing setting can still be turned off.</string>
+    <string name="memory_tools_status_stale">The chat or draft changed. Reopen this dialog to enable tools.</string>
+    <string name="memory_tools_saving">Saving tool permission…</string>
+    <string name="memory_tools_confirm_title">Enable model memory tools?</string>
+    <string name="memory_tools_confirm_message">Chat: %1$s\nAPI profile: %2$s\nModel: %3$s\nModel service: %4$s\n\nAllow the model to query authorized NORMAL memories and suggest changes for your review. Tools can coexist with web search. Lookups run locally, and only the model receives their results. Web providers receive restricted queries.</string>
+    <string name="memory_tools_confirm_draft">New unsaved conversation</string>
+    <string name="memory_tools_enable">Enable tools</string>
+    <string name="memory_tools_save_failed">Could not save the tool choice. Access was not widened.</string>
+    <string name="memory_tools_disable_failed">Tools are disabled for this app session, but the setting was not saved. Retry turning them off before relying on this after restart.</string>
+    <string name="memory_tools_retry_disable">Retry saving Off</string>
+    <string name="memory_tools_short_on">Model memory tools · On  ›</string>
+    <string name="memory_tools_short_off">Model memory tools · Off  ›</string>
+</resources>

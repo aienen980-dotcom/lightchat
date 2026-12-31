@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_dialog_title">Choose theme</string>
+
+    <string name="settings_section_api_profiles">API profiles</string>
+    <string name="settings_profiles_description">OpenAI-compatible endpoints. Requests go directly from this device to the endpoint you configure.</string>
+    <string name="settings_profiles_empty">No API profiles yet.\nAdd an OpenAI-compatible endpoint (Base URL and API key) to start chatting.</string>
+    <string name="settings_profiles_load_error">Couldn\'t load API profiles.</string>
+    <string name="settings_add_api">Add API profile</string>
+    <string name="settings_delete_dialog_title">Delete API profile?</string>
+    <string name="settings_delete_dialog_message">Delete “%1$s”? Its saved API key and fetched model list will be removed. Your conversations are kept.</string>
+    <string name="settings_delete_failed">Couldn\'t delete the profile.</string>
+    <string name="settings_delete_in_progress">Deleting profile…</string>
+    <string name="settings_delete_profile_cd">Delete %1$s</string>
+    <string name="settings_profile_key_saved">API key: •••••••• saved</string>
+    <string name="settings_profile_key_missing">API key: not set</string>
+    <string name="settings_profile_default_model">Default model: %1$s</string>
+    <string name="settings_profile_no_default_model">Default model: not set</string>
+    <string name="settings_profile_unnamed">Unnamed profile</string>
+    <string name="settings_badge_default">Default</string>
+    <string name="settings_key_note">API keys are encrypted with the Android Keystore before they are stored. Cloud backup and device transfer are disabled for this app, so keys are not included in backups.</string>
+
+    <string name="settings_section_about">About &amp; privacy</string>
+    <string name="settings_about_privacy">LightChat stores your conversations, API profiles and settings on this device only. There are no accounts, ads, analytics or telemetry, and requests are sent directly to the API endpoint you configure.</string>
+    <string name="settings_about_version_label">Version</string>
+    <string name="settings_about_license_label">License</string>
+    <string name="settings_about_license_value">MIT License</string>
+    <string name="settings_version_unknown">Unknown</string>
+
+    <!-- Usage statistics -->
+    <string name="settings_section_usage">Usage</string>
+    <string name="settings_stats_open">Usage statistics</string>
+    <string name="settings_stats_description">Review token totals, cache hits and latency from saved replies.</string>
+
+    <!-- Backup and restore -->
+    <string name="settings_section_backup">Backup &amp; restore</string>
+    <string name="settings_backup_description">Export conversations, API profiles, models and settings to a local JSON file, or restore one. API keys, search keys and authorization headers are never included.</string>
+    <string name="settings_backup_open">Back up or restore</string>
+    <string name="backup_title">Backup &amp; restore</string>
+    <string name="backup_section_export">Export</string>
+    <string name="backup_export_desc">Creates an unencrypted local JSON file with your conversations, API profiles, models and display/search settings. API keys, search credentials and authorization headers are never included. Local model proposal review records are not included. The file can contain your chat messages, so keep it somewhere private.</string>
+    <string name="backup_export_button">Export backup file</string>
+    <string name="backup_section_restore">Restore</string>
+    <string name="backup_restore_desc">Choose a LightChat backup file. You can preview what will change before anything is written.</string>
+    <string name="backup_choose_file">Choose backup file</string>
+    <string name="backup_no_file">No backup file selected.</string>
+    <string name="backup_mode_label">Restore mode</string>
+    <string name="backup_mode_merge">Merge with current data</string>
+    <string name="backup_mode_overwrite">Replace everything</string>
+    <string name="backup_mode_merge_desc">Keeps existing items. A conversation or API profile that already exists is left untouched, and display/search settings stay unchanged. Local model proposal review records are cleared.</string>
+    <string name="backup_mode_overwrite_desc">Replaces all current profiles, models, conversations, messages, long-term memories (including history and tombstones) and display/search settings. Local model proposal review records are cleared. This can’t be undone.</string>
+    <string name="backup_preview_button">Preview restore</string>
+    <string name="backup_preview_title">What will change</string>
+    <string name="backup_preview_summary">Will add: %1$d profile(s), %2$d model(s), %3$d conversation(s), %4$d message(s), %5$d memory item(s).\nWill skip: %6$d profile(s), %7$d model(s), %8$d conversation(s), %9$d message(s), %10$d memory item(s).</string>
+    <string name="backup_preview_settings_replaced">Display and search preferences will be replaced.</string>
+    <string name="backup_preview_settings_kept">Display and search preferences will stay unchanged.</string>
+    <string name="backup_preview_credentials_overwrite">API keys and sensitive authorization headers are not in the backup. Every restored profile needs its key entered again; the search key is cleared.</string>
+    <string name="backup_preview_credentials_merge">API keys are not imported or changed. Profiles from the backup will need their keys entered in API settings.</string>
+    <string name="backup_preview_conflicts">Some incoming message ids already exist in another conversation. Merge can’t apply safely; choose Replace everything or make a fresh backup.</string>
+    <string name="backup_preview_overwrite_warning">Replacing deletes everything currently in LightChat and cannot be undone.</string>
+    <string name="backup_restore_button">Restore backup</string>
+    <string name="backup_restore_button_overwrite">Replace everything</string>
+    <string name="backup_confirm_title">Restore this backup?</string>
+    <string name="backup_confirm_merge">Add %1$d conversation(s), %2$d message(s) and %3$d memory item(s)? Existing items and preferences will be kept, but local model proposal review records will be cleared.</string>
+    <string name="backup_confirm_overwrite">Replace ALL current conversations, profiles, models, long-term memories and settings with this backup? Restored profiles and the search provider will need their keys entered again. Local model proposal review records will be cleared. This cannot be undone.</string>
+    <string name="backup_confirm_merge_action">Restore</string>
+    <string name="backup_confirm_overwrite_action">Replace everything</string>
+    <string name="backup_export_success">Backup exported.</string>
+    <string name="backup_export_failed">Couldn’t export backup: %1$s</string>
+    <string name="backup_read_failed">Couldn’t read the backup file: %1$s</string>
+    <string name="backup_invalid">This file can’t be restored: %1$s</string>
+    <string name="backup_restore_failed">Restore failed: %1$s</string>
+    <string name="backup_restore_success">Restore complete. LightChat will restart.</string>
+    <string name="backup_in_progress">Working…</string>
+    <string name="backup_restart_ok">OK</string>
+
+    <!-- Profile editor -->
+    <string name="settings_add_profile_title">Add API profile</string>
+    <string name="settings_edit_profile_title">Edit API profile</string>
+    <string name="settings_field_name">Name</string>
+    <string name="settings_name_hint">e.g. My OpenAI-compatible API</string>
+    <string name="settings_field_protocol">Protocol</string>
+    <string name="settings_protocol_dialog_title">Choose protocol</string>
+    <string name="settings_protocol_change_cd">Change protocol, currently %1$s</string>
+    <string name="settings_field_base_url">Base URL</string>
+    <string name="settings_base_url_hint">https://api.example.com/v1</string>
+    <string name="settings_base_url_helper">Include the API version path your provider expects, such as /v1. Do not include /chat/completions.</string>
+    <string name="settings_field_api_key">API key</string>
+    <string name="settings_api_key_hint_new">Enter API key (optional)</string>
+    <string name="settings_api_key_hint_saved">Saved; leave blank to keep</string>
+    <string name="settings_api_key_helper_saved">A key is saved on this device. Leave this field blank to keep it.</string>
+    <string name="settings_api_key_helper_replacing_saved">The saved key will be replaced when you save.</string>
+    <string name="settings_api_key_helper_new">The key is encrypted with the Android Keystore before it is stored.</string>
+    <string name="settings_api_key_helper_blank">No API key entered. You can still save, but connection tests will fail until a key is added.</string>
+    <string name="settings_api_key_helper_clearing">The saved key will be removed when you save.</string>
+    <string name="settings_clear_saved_key">Clear saved API key</string>
+    <string name="settings_field_default_model">Default model</string>
+    <string name="settings_default_model_hint">Optional, e.g. gpt-4o-mini</string>
+    <string name="settings_default_model_helper">Used when a chat has no model selected. Fetching models can fill this in automatically.</string>
+    <string name="settings_allow_insecure_http">Allow insecure HTTP</string>
+    <string name="settings_allow_insecure_http_warning">HTTP sends your API key and messages unencrypted. Only enable this for a server you trust, such as one on your local network.</string>
+    <string name="settings_button_test">Test connection</string>
+    <string name="settings_button_fetch">Fetch models</string>
+
+    <string name="settings_status_saving">Saving…</string>
+    <string name="settings_status_testing">Testing connection…</string>
+    <string name="settings_status_fetching">Fetching models…</string>
+    <string name="settings_status_saving_models">Saving selected models…</string>
+    <string name="settings_test_success">Connection successful</string>
+    <string name="settings_latency_ms">%1$d ms</string>
+    <string name="settings_test_failed">Connection failed: %1$s</string>
+    <string name="settings_fetch_failed">Couldn\'t fetch models: %1$s</string>
+    <string name="settings_fetch_empty">The server returned no models.</string>
+    <string name="settings_fetch_auto_default">Default model set to %1$s.</string>
+    <plurals name="settings_model_count">
+        <item quantity="one">%1$d model</item>
+        <item quantity="other">%1$d models</item>
+    </plurals>
+    <plurals name="settings_models_fetched">
+        <item quantity="one">Fetched %1$d model.</item>
+        <item quantity="other">Fetched %1$d models.</item>
+    </plurals>
+    <plurals name="settings_models_kept">
+        <item quantity="one">Kept %1$d model.</item>
+        <item quantity="other">Kept %1$d models.</item>
+    </plurals>
+    <string name="settings_fetch_select_title">Choose models to keep</string>
+    <string name="settings_fetch_select_empty">Keep at least one model.</string>
+    <string name="settings_fetch_select_cancel">Model selection not saved.</string>
+
+    <string name="settings_error_name_blank">Enter a name for this profile.</string>
+    <string name="settings_error_url_blank">Enter the Base URL.</string>
+    <string name="settings_error_url_invalid">Enter a valid http(s) Base URL without spaces or credentials.</string>
+    <string name="settings_error_url_query_fragment">Base URL can\'t include a query string or fragment (remove ? or # and everything after it).</string>
+    <string name="settings_error_url_insecure">This Base URL uses HTTP. Enable “Allow insecure HTTP” to use it.</string>
+    <string name="settings_error_save_failed">Couldn\'t save the profile. Please try again.</string>
+    <string name="settings_error_profile_missing">This API profile no longer exists.</string>
+    <string name="settings_error_profile_load_failed">Couldn\'t load this API profile. It may have been deleted.</string>
+    <string name="settings_error_save_first">Save this profile first, then fetch models.</string>
+    <string name="settings_error_key_unreadable">The saved API key couldn\'t be read. Enter the key again and save.</string>
+    <string name="settings_error_network_generic">The request failed. Check the URL and your connection, then try again.</string>
+    <string name="settings_error_save_models_failed">Models were fetched but couldn\'t be saved.</string>
+    <string name="settings_error_protocol_unsupported">This protocol isn\'t available in this version.</string>
+    <string name="settings_error_with_detail">%1$s: %2$s</string>
+    <string name="settings_error_kind_auth">Authentication failed</string>
+    <string name="settings_error_kind_forbidden">Access forbidden</string>
+    <string name="settings_error_kind_not_found">Not found</string>
+    <string name="settings_error_kind_rate_limit">Rate limit reached</string>
+    <string name="settings_error_kind_server">Server error</string>
+    <string name="settings_error_kind_timeout">Request timed out</string>
+    <string name="settings_error_kind_network">Network error</string>
+    <string name="settings_error_kind_invalid_request">Invalid request</string>
+    <string name="settings_error_kind_context_length">Context too long</string>
+    <string name="settings_error_kind_unsupported_protocol">Unsupported protocol</string>
+    <string name="settings_error_kind_unknown">Unknown error</string>
+    <string name="settings_section_memory">Memory</string>
+    <string name="settings_memory_open">Long-term memory</string>
+    <string name="settings_memory_description">Manage saved facts, versions and scope.</string>
+    <string name="settings_api_key_hint_rebind">Enter the key for this connection</string>
+    <string name="settings_profile_key_rebind_required">The server or protocol changed. Enter a key for this connection or explicitly clear the saved key. Previous custom headers will not be sent.</string>
+    <string name="settings_profile_key_reenter_after_restart">The unsubmitted key was not restored. Enter it again, or explicitly clear an existing saved key.</string>
+    <string name="settings_profile_rebind_notice">The connection changed. Saving detaches previous custom headers and the remote model list; select or re-enter a default model for this connection if needed.</string>
+    <string name="settings_profile_changed_reload">The saved profile changed. Reopen the profile before continuing.</string>
+    <string name="backup_preview_missing_sources">Skipped %1$d memories because the local conversation lacks the source message.</string>
+    <string name="backup_preview_protected">Skipped %1$d memories matching deletion records to prevent unintended recovery.</string>
+</resources>

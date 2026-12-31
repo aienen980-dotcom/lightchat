@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_latency_prepare">Local preparation %1$s</string>
+    <string name="chat_latency_queue">Queue / foreground wait %1$s</string>
+    <string name="chat_latency_request_prepare">Memory / tool preparation %1$s</string>
+    <string name="chat_latency_fit">Final budget fitting (total) %1$s</string>
+    <string name="chat_latency_turn_reasoning">Submit → first reasoning %1$s</string>
+    <string name="chat_latency_turn_answer">Submit → first answer %1$s</string>
+    <string name="chat_latency_reasoning_bind">Reasoning event → visible bind %1$s</string>
+    <string name="chat_latency_reasoning_draw">Reasoning event → draw %1$s</string>
+    <string name="chat_latency_answer_bind">Answer event → visible bind %1$s</string>
+    <string name="chat_latency_answer_draw">Answer event → draw %1$s</string>
+    <string name="chat_latency_attempt_info">Network event times start from each separate call. Draw measures app rendering, not physical display. Unobserved phases are omitted.</string>
+    <string name="chat_latency_initial">Initial request</string>
+    <string name="chat_latency_continuation">Model continuation</string>
+    <string name="chat_latency_search">After search</string>
+    <string name="chat_latency_tool_fallback">Tool compatibility fallback</string>
+    <string name="chat_latency_usage_retry">Usage-field compatibility retry</string>
+    <string name="chat_latency_attempt">Attempt %1$d · %2$s</string>
+    <string name="chat_latency_call">Started after submit %1$s</string>
+    <string name="chat_latency_serialize">Build/serialize request %1$s</string>
+    <string name="chat_latency_wait_admission">Serialize → enqueue %1$s</string>
+    <string name="chat_latency_headers_end">Headers fully received %1$s</string>
+    <string name="chat_latency_first_data">First SSE data event %1$s</string>
+    <string name="chat_latency_after_headers">Headers → first SSE data %1$s</string>
+    <string name="chat_latency_first_reasoning">First reasoning text %1$s</string>
+    <string name="chat_latency_first_answer">First answer text %1$s</string>
+    <string name="chat_latency_omitted">%1$d further attempts not retained</string>
+    <string name="chat_latency_legacy">Legacy timing (older measurement; not directly comparable)</string>
+    <string name="chat_latency_reported">Server-reported timing %1$s</string>
+    <string name="chat_latency_legacy_sse">First SSE (legacy) %1$s</string>
+    <string name="chat_latency_legacy_token">First content (legacy) %1$s</string>
+    <string name="chat_latency_legacy_bind">Binding (legacy) %1$s</string>
+    <string name="chat_latency_legacy_headers">Headers (legacy) %1$s</string>
+    <string name="chat_latency_last_reported">Last attempt: server-reported timing %1$s</string>
+    <string name="chat_latency_last_response">Last attempt: response ID %1$s</string>
+</resources>

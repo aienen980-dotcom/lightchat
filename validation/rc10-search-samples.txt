@@ -1,0 +1,8 @@
+Host Java application SearchClient, maxResults 30. Single host samples only, not mobile benchmarks.
+MWMBL Linux api.mwmbl.org=200 candidates=110 accepted=30 elapsed_ms=6349
+MWMBL OpenAI api.mwmbl.org=200 candidates=88 accepted=30 elapsed_ms=894
+MWMBL 原神 api.mwmbl.org=200 candidates=61 accepted=13 elapsed_ms=565
+MWMBL GPTAstra api.mwmbl.org=200 api.mwmbl.org=200 candidates=10 accepted=9 elapsed_ms=1315
+FREE 原神 7.3 卡池 cdn.jsdelivr.net=200 candidates=null accepted=1 elapsed_ms=2442
+BING 原神 7.3 卡池 www.bing.com=200 candidates=0 accepted=0 elapsed_ms=2395
+BING Python 3.13 release notes www.bing.com=200 candidates=10 accepted=0 elapsed_ms=456
